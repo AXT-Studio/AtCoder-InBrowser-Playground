@@ -1,5 +1,18 @@
 # AtCoder In-Browser Playground (AIBP)
 
+> [!IMPORTANT]
+> この拡張機能は、2026年12月10日に**機能開発を終了**しました。
+> 今後は、同日リリースの**後継拡張機能「AyaExpTech Alcove」をご利用ください**。
+> なお、2027年3月までを目安に、重大なバグや安全性の問題の修正対応は維持されます。
+>
+> This extension **finished feature development** on December 10, 2026.
+> Moving forward, please **use the successor extension "AyaExpTech Alcove,"** which was released on the same day.
+> Please note that critical bug fixes and security issue resolutions will be maintained until around March 2027.
+>
+> [!["AyaExpTech Alcove" README](https://img.shields.io/badge/"AyaExpTech_Alcove"_README-gray?logo=github&logoColor=white)](https://github.com/AXT-Studio/Alcove) [![Chrome Web Store: Click to Install](https://img.shields.io/badge/Click_to_Install-brightgreen?logo=chromewebstore&logoColor=white&label=Chrome%20Web%20Store)](https://chromewebstore.google.com/detail/ayaexptech-alcove/deefnlmiedjalbkeanfclcbhkpkpnjfh) [![Firefox Add-ons: Click to Install](https://img.shields.io/badge/Click_to_Install-orange?logo=firefoxbrowser&logoColor=white&label=Firefox%20Add-ons)](https://addons.mozilla.org/ja/firefox/addon/ayaexptech-alcove/)
+
+---
+
 [![release](https://img.shields.io/github/v/release/AXT-Studio/AtCoder-InBrowser-Playground?include_prereleases&sort=semver&logo=github)](https://github.com/AXT-Studio/AtCoder-InBrowser-Playground/releases/latest) [![Chrome Web Store: Click to Install](https://img.shields.io/badge/Click_to_Install-brightgreen?logo=chromewebstore&logoColor=white&label=Chrome%20Web%20Store)](https://chromewebstore.google.com/detail/atcoder-in-browser-playgr/peebgngcbbimicflmefcmbobenpfbnok) [![Firefox Add-ons: Click to Install](https://img.shields.io/badge/Click_to_Install-orange?logo=firefoxbrowser&logoColor=white&label=Firefox%20Add-ons)](https://addons.mozilla.org/ja/firefox/addon/atcoder-in-browser-playground/)
 
 AtCoderの問題ページに、ブラウザ上で動作が完結するコードエディター・テスターを追加するWeb拡張機能です。  
